@@ -46,7 +46,7 @@ width="420"/>
 <!-- LEFT: CHAINSAW MAN -->
 <td align="center">
 
-<h2>🎌 Chainsaw Man Favorites</h2>
+<h2>My Fav char's</h2>
 
 <table>
 <tr>
@@ -77,7 +77,7 @@ width="420"/>
 <!-- RIGHT: TERMINAL ABOUT BOX -->
 <td align="center">
 
-<h2>💻 System Info</h2>
+<h2>System Info</h2>
 
 <pre style="background:#0d0d0d; padding:18px; border-radius:10px; text-align:left; display:inline-block; font-family:monospace; line-height:1.4;">
 <span style="color:#00ff00;">user@github:~$ whoami</span>
@@ -110,7 +110,7 @@ learning, building, improving...
 
 </div>
 <br><br>
-<h2 align="center">📇 Knowledge 📇</h2>
+<h2 align="center"> Knowledge </h2>
 
 <div align="center">
 <img src="https://ella.janitorai.com/media-approved/Ju38KuFloKY6nQFX8Hxmj.gif">
